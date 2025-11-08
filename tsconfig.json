@@ -1,0 +1,11 @@
+{
+	"extends": [
+		"@tsconfig/strictest",
+		"@tsconfig/vite-react"
+	],
+	"compilerOptions": {
+		// "verbatimModuleSyntax": true,
+	},
+	"include": ["src"],
+	"exclude": ["dist", "node_modules"],
+}

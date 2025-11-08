@@ -1,0 +1,51 @@
+header {
+	text-align: center;
+}
+
+.inputs {
+	text-align: center;
+}
+
+.file-input {
+	bottom: 0;
+	height: 1px;
+	opacity: 0.01;
+	position: fixed;
+	right: 0;
+	width: 1px;
+}
+
+.controls {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1ch;
+	justify-content: space-evenly;
+
+	input[type="number"] {
+		field-sizing: content;
+		width: auto;
+	}
+
+	input[type="color"] {
+		vertical-align: middle;
+	}
+
+	button[aria-pressed] {
+		filter: invert() hue-rotate(180deg);
+	}
+}
+
+main {
+	flex: 1;
+}
+
+.output {
+	text-align: center;
+
+	canvas {
+		border: 1px solid;
+		max-height: 60vh;
+		max-width: 100%;
+	}
+}
